@@ -5,3 +5,7 @@
   * [UC1](https://github.com/jnick1/MyCollege/wiki/UC1)
   * [UC2](https://github.com/jnick1/MyCollege/wiki/UC2)
   * [UC3](https://github.com/jnick1/MyCollege/wiki/UC3)
+  * [UC4](https://github.com/jnick1/MyCollege/wiki/UC4)
+  * [UC5](https://github.com/jnick1/MyCollege/wiki/UC5)
+  * [UC6](https://github.com/jnick1/MyCollege/wiki/UC6)
+  * [UC7](https://github.com/jnick1/MyCollege/wiki/UC7)
