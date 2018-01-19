@@ -5,18 +5,18 @@
   * Use Cases
   * Activity Diagrams
 * Sprint 3
-  * User Stories
+  * [User Stories](https://github.com/jnick1/MyCollege/issues?utf8=✓&q=is%3Aissue+label%3A"Story"+milestone%3A"Release+0.2.0")
   * Use Cases
   * Activity Diagrams
 * Sprint 4
-  * User Stories
+  * [User Stories](https://github.com/jnick1/MyCollege/issues?utf8=✓&q=is%3Aissue+label%3A"Story"+milestone%3A"Release+0.3.0")
   * Use Cases
   * Activity Diagrams
 * Sprint 5
-  * User Stories
+  * [User Stories](https://github.com/jnick1/MyCollege/issues?utf8=✓&q=is%3Aissue+label%3A"Story"+milestone%3A"Release+0.4.0")
   * Use Cases
   * Activity Diagrams
 * Sprint 6
-  * User Stories
+  * [User Stories](https://github.com/jnick1/MyCollege/issues?utf8=✓&q=is%3Aissue+label%3A"Story"+milestone%3A"Release+0.5.0")
   * Use Cases
   * Activity Diagrams
