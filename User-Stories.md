@@ -1,3 +1,6 @@
+# User Stories
+The key words “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL NOT”, “SHOULD”, “SHOULD NOT”, “RECOMMENDED”, “MAY”, and “OPTIONAL” herein used are to be interpreted as described in [RFC 2119](http://tools.ietf.org/html/rfc2119).
+
 ## Account/profile management
 - As a user, I MUST be able to create a user profile.
 - As a user, I MUST be able to recover a forgotten password.
