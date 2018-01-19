@@ -1,7 +1,7 @@
 # MyCollege Documentation Table of Contents
 * Sprint 1
 * Sprint 2
-  * User Stories
+  * [User Stories](https://github.com/jnick1/MyCollege/issues?utf8=✓&q=is%3Aissue+label%3A"Story"+milestone%3A"Release+0.1.0")
   * Use Cases
   * Activity Diagrams
 * Sprint 3
