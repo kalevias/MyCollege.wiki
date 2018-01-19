@@ -1,3 +1,4 @@
+# Page Hierarchy
 * [Home](https://github.com/jnick1/MyCollege/wiki)
 * [User Stories](https://github.com/jnick1/MyCollege/wiki/User-Stories)
 * Use Cases
