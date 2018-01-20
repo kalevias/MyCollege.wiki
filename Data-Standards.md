@@ -5,7 +5,7 @@ Data standards defined herein specify the format in which certain types of input
 Format|Reference|Constraints
 --|--|--
 Names||No validation required.
-Password|[How should I calculate the entropy of a password?](https://crypto.stackexchange.com/a/376)|
+Password|[How should I calculate the entropy of a password?](https://crypto.stackexchange.com/a/376)|Minimum password strength required: Medium<ul><li>validate_Rentropy(password)<=40 --> Weak</li><li>validate_Rentropy(password)<=70 --> Medium</li><li>validate_Rentropy(password)>70 --> Strong</li></ul>
 E-mail address|[RFC 5322](https://tools.ietf.org/html/rfc5322)|
 Phone number|[Wikipedia: National conventions for writing telephone numbers](https://en.wikipedia.org/wiki/National_conventions_for_writing_telephone_numbers)|Most of the time, users will input a whole variety of telephone numbers, and since we're not using any automated calling system, we can probably perform minimal validation on the input data
 Country||Only countries recognized by the United Nations may be input
