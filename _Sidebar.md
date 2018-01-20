@@ -1,5 +1,6 @@
 # Page Hierarchy
 * [Home](https://github.com/jnick1/MyCollege/wiki)
+* [Data Standards](https://github.com/jnick1/MyCollege/wiki/Data-Standards)
 * [User Stories](https://github.com/jnick1/MyCollege/wiki/User-Stories)
 * Use Cases
   * [UC1](https://github.com/jnick1/MyCollege/wiki/UC1)
