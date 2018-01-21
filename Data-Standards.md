@@ -18,36 +18,36 @@ Postal code||Postal codes may be up to 12 digits in length, no longer.
 The folder structure we're using for the site:<br>
 Note: if a folder is indicated as being *ignored*, you must upload the files you include into the Google Drive, as they won't (and shouldn't) be uploaded to GitHub. This mainly applies to when we're using other people's work in code libraries, etc. If it is a library of code, just include a link to where we should get the file from for our own development servers, don't actually upload every file in that case.
 
-* .documentation
+* ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png).documentation
   * [what the documentation is for]
     * [the documentation]
-* classes
-  * entities
+* ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)classes
+  * ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)entities
     * [model classes go here]
   * [controller classes go here]
-* downloads
+* ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)downloads
   * [temporary location where files are copied to before they can be downloaded by a user. Folder is ignored]
-* files
+* ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)files
   * [location where uploaded files are stored by the system; inaccessible to users. Folder is ignored]
-* pages
-  * [page name]
-    * css
+* ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)pages
+  * ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)[page name]
+    * ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)css
       * [css used **only** in *page name* go here]
-    * images
+    * ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)images
       * [images used **only** in *page name* go here]
-    * js
+    * ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)js
       * [JavaScript code used **only** in *page name* go here]
     * [PHP files for *page name* go here]
-* resources
-  * fonts
+* ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)resources
+  * ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)fonts
     * [fonts used across any pages go here. Folder is ignored]
-  * images
+  * ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)images
     * [images used across **all** pages go here]
-  * jslib
+  * ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)jslib
     * [JavaScript libraries used across any pages go here. Folder is ignored]
-* node_modules
+* ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)node_modules
   * [library directory for anything we download for Node.js (if we so choose to use it). Folder is ignored]
-* vendor
+* ![](http://www.contrebombarde.com/concerthall/images/24x24/folder.png)vendor
   * [library directory for anything we download via Composer (if we so choose to use it). Folder is ignored]
 
 ## Appendix A: Relative entropy calculation algorithm
