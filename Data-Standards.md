@@ -1,3 +1,4 @@
+## User Input Validation
 Data standards defined herein specify the format in which certain types of input on the website are accepted. It is recommended that, though some input formats may have strictly specified references (e.g. email), one should not manually code validation checkers that pertain to such standards, as many such validators have been written previously.
 
 **Please keep in mind that every input must be sanitized to protect against code injection.**
@@ -13,7 +14,43 @@ State/Province||Only states or provinces within the currently selected country m
 Street address||No validation required
 Postal code||Postal codes may be up to 12 digits in length, no longer.
 
-### Appendix A: Relative entropy calculation algorithm
+## Folder structure
+The folder structure we're using for the site:<br>
+Note: if a folder is indicated as being *ignored*, you must upload the files you include into the Google Drive, as they won't (and shouldn't) be uploaded to GitHub. This mainly applies to when we're using other people's work in code libraries, etc. If it is a library of code, just include a link to where we should get the file from for our own development servers, don't actually upload every file in that case.
+
+* .documentation
+  * [what the documentation is for]
+    * [the documentation]
+* classes
+  * entities
+    * [model classes go here]
+  * [controller classes go here]
+* downloads
+  * [temporary location where files are copied to before they can be downloaded by a user. Folder is ignored]
+* files
+  * [location where uploaded files are stored by the system; inaccessible to users. Folder is ignored]
+* pages
+  * [page name]
+    * css
+      * [css used **only** in *page name* go here]
+    * images
+      * [images used **only** in *page name* go here]
+    * js
+      * [JavaScript code used **only** in *page name* go here]
+    * [PHP files for *page name* go here]
+* resources
+  * fonts
+    * [fonts used across any pages go here. Folder is ignored]
+  * images
+    * [images used across **all** pages go here]
+  * jslib
+    * [JavaScript libraries used across any pages go here. Folder is ignored]
+* node_modules
+  * [library directory for anything we download for Node.js (if we so choose to use it). Folder is ignored]
+* vendor
+  * [library directory for anything we download via Composer (if we so choose to use it). Folder is ignored]
+
+## Appendix A: Relative entropy calculation algorithm
 Algorithm is written in JavaScript. Also, GitHub markdown being the garbage that it is, isn't preserving carriage returns in the code below, so you'll need to auto-format it in your IDE to see it properly organized.
 
 `function validate_Rentropy(string) {
