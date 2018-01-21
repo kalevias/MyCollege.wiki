@@ -12,7 +12,7 @@ US5|As a user, I MUST be able to logout of my account.
 US6|As a student, I SHOULD be able to edit in my contact information. 
 US7|As a student, I COULD be able to add photos to my profile. 
 US8|As a college rep, I COULD be able to post photos to my profile.
-## College event management
+## College profile/event management
 ID|User Story
 --|--
 US9|As a college rep, I SHOULD be able to post about upcoming events. 
