@@ -12,18 +12,7 @@ US5|As a user, I MUST be able to logout of my account.
 US6|As a student, I SHOULD be able to edit in my contact information. 
 US7|As a student, I COULD be able to add photos to my profile. 
 US8|As a college rep, I COULD be able to post photos to my profile.
-## College profile/event management
-ID|User Story
---|--
-US9|As a college rep, I SHOULD be able to post about upcoming events. 
-US10|As a student, I COULD be able to filter events based on their category
-## Notifications management
-ID|User Story
---|--
-US11|As a student, I MUST be able to view a list of the colleges I am following.
-US12|As a student, I SHOULD be able to follow colleges that interest me for updates. 
-US13|As a student, I SHOULD be able to receive notifications regarding colleges I follow.
-US14|As a student, I SHOULD be able to turn off notifications from colleges I follow. 
+
 ## College browsing & searching
 ID|User Story
 --|--
@@ -31,6 +20,7 @@ US15|As a student, I MUST be able to search for a college.
 US16|As a student, I MUST be able to search for colleges based on distance from home.
 US17|As a student, I SHOULD be able to search for colleges based on number of students who attend. 
 US18|As a student, I SHOULD be able to search for colleges based on user reviews. 
+
 ## College matching & ranking
 ID|User Story
 --|--
@@ -40,4 +30,15 @@ US21|As a student, I SHOULD be able to enter in my desired career information.
 US22|As a student, I SHOULD be able to enter in my volunteering history.
 US23|As a student, I SHOULD be able to enter in my test scores.
 US24|As a student, I SHOULD be able to upload a resume to my profile. 
+
+## College event/Notifications Management 
+ID|User Story
+--|--
+US9|As a college rep, I SHOULD be able to post about upcoming events. 
+US10|As a student, I COULD be able to filter events based on their category.
+US11|As a student, I MUST be able to view a list of the colleges I am following.
+US12|As a student, I SHOULD be able to follow colleges that interest me for updates. 
+US13|As a student, I SHOULD be able to receive notifications regarding colleges I follow.
+US14|As a student, I SHOULD be able to turn off notifications from colleges I follow. 
+
 ## Web scrapers
