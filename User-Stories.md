@@ -19,7 +19,15 @@ ID|User Story
 US15|As a student, I MUST be able to search for a college.
 US16|As a student, I MUST be able to search for colleges based on distance from home.
 US17|As a student, I SHOULD be able to search for colleges based on number of students who attend. 
-US18|As a student, I SHOULD be able to search for colleges based on user reviews. 
+US18|As a student, I COULD be able to search for colleges based on user reviews. 
+US19|As a student, I SHOULD be able to search for colleges based on tuition rates. 
+US20|As a student, I SHOULD be able to search for colleges based on average college entry exam scores. 
+US21|As a student, I SHOULD be able to search for colleges based on acceptance rates. 
+US22|As a student, I SHOULD be able to search for colleges based on student gender ratio.
+US23|As a student, I SHOULD be able to search for colleges based on student professor ratio. 
+US24|As a student, I COULD be able to search for colleges based on average financial aid packages. 
+US25|As a student, I COULD be able to search for colleges based on the existence of the availability of on campus housing. 
+US26|As a student, I WOULD LIKE to be able to search for colleges based on student activities. 
 
 ## College matching & ranking
 ID|User Story
