@@ -13,7 +13,7 @@ US6|As a student, I SHOULD be able to edit in my contact information.
 US7|As a student, I COULD be able to add photos to my profile. 
 US8|As a college rep, I COULD be able to post photos to my profile.
 
-## College browsing & searching
+## College Browsing/Management 
 ID|User Story
 --|--
 US15|As a student, I MUST be able to search for a college.
