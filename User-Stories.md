@@ -9,7 +9,7 @@ US2|As a user, I MUST be able to recover a forgotten password.
 US3|As a student, I MUST be able to edit any information on my profile.
 US4|As a user, I MUST be able to login to my account.
 US5|As a user, I MUST be able to logout of my account. 
-US6|As a student, I SHOULD be able to edit in my contact information. 
+US6|As a student, I SHOULD be able to edit my contact information. 
 US7|As a student, I COULD be able to add photos to my profile. 
 US8|As a college rep, I COULD be able to post photos to my profile.
 
