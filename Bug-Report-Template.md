@@ -5,19 +5,19 @@ When creating a bug report, please also remember to assign it to the person most
 Finally, remember to include the, "Bug Report," header when you copy and paste the template into a bug report.
 
 ## Bug severity definitions
-**Bug-Blocker**  
+![](http://www.moofreechocolates.com/favicon.ico)**Bug-Blocker**  
 The bug prevents users from being able to use a function of the application and no workaround is available. Examples: complete feature failure, fatal crashes with 100% reproducability, data loss on accessing database
 
-**Bug-Critical**  
+![](https://www.sott.net/images/icons/up.png)**Bug-Critical**  
 The bug prevents users from being able to use a function of the application, but a workaround exists. Examples: if a feature itself doesn't work, but can be accomplished by doing 10 complicated steps in another part of the application
 
-**Bug-Major**  
+![](https://i.imgur.com/h6TICRN.gif)**Bug-Major**  
 The bug does not prevent users from being able to use a function of the application, but productivity is severely negatively affected. Examples: very poor loading times, unnecessarily complicated UI to the point of frustration
 
-**Bug-Minor**  
+![](https://i.imgur.com/9GMXhEi.gif)**Bug-Minor**  
 The bug does not prevent users from being able to use a function of the application, but user experience is negatively impacted. Examples: requiring user re-login to update changes made to a profile, no input validation on forms
 
-**Bug-Trivial**  
+![](https://i.imgur.com/89J5EYv.gif)**Bug-Trivial**  
 The bug has no impact on function of the application and only represents aesthetic improvements, typos, or the like. Examples: Minor optimizations in runtime, spelling errors, visual UI glitches
 
 ## Bug Report
