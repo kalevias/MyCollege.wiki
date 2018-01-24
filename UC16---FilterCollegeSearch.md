@@ -1,5 +1,7 @@
 
 UC16 |FilterCollegeSearch
+-- | --
+
 Actors | Student
 Description | Student is able to search for colleges using filters with this functionality. 
 Precondition | Student is logged into their MyCollege account. 
