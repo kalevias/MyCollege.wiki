@@ -6,10 +6,10 @@ Finally, remember to include the, "Bug Report," header when you copy and paste t
 
 ## Bug severity definitions
 ![](http://www.moofreechocolates.com/favicon.ico)**Bug-Blocker**  
-The bug prevents users from being able to use a function of the application and no workaround is available. Examples: complete feature failure, fatal crashes with 100% reproducability, data loss on accessing database
+The bug prevents users from being able to use a function of the application or causes data loss and no workaround is available. Examples: complete feature failure, fatal crashes with 100% reproducability, data loss on accessing database
 
 ![](https://www.sott.net/images/icons/up.png)**Bug-Critical**  
-The bug prevents users from being able to use a function of the application, but a workaround exists. Examples: if a feature itself doesn't work, but can be accomplished by doing 10 complicated steps in another part of the application
+The bug prevents users from being able to use a function of the application or causes data loss, but a workaround exists. Examples: if a feature itself doesn't work, but can be accomplished by doing 10 complicated steps in another part of the application
 
 ![](https://i.imgur.com/h6TICRN.gif)**Bug-Major**  
 The bug does not prevent users from being able to use a function of the application, but productivity is severely negatively affected. Examples: very poor loading times, unnecessarily complicated UI to the point of frustration
