@@ -15,7 +15,7 @@ The bug prevents users from being able to use a function of the application or c
 The bug does not prevent users from being able to use a function of the application, but productivity is severely negatively affected. Examples: very poor loading times, unnecessarily complicated UI to the point of frustration
 
 ![](https://i.imgur.com/9GMXhEi.gif)**Bug-Minor**  
-The bug does not prevent users from being able to use a function of the application, but user experience is negatively impacted. Examples: requiring user re-login to update changes made to a profile, no input validation on forms
+The bug does not prevent users from being able to use a function of the application, but user experience is negatively impacted. Examples: requiring user re-login to update changes made to a profile, no input validation feedback on forms
 
 ![](https://i.imgur.com/89J5EYv.gif)**Bug-Trivial**  
 The bug has no impact on function of the application and only represents aesthetic improvements, typos, or the like. Examples: Minor optimizations in runtime, spelling errors, visual UI glitches
