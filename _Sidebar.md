@@ -1,8 +1,8 @@
 # Page Hierarchy
 * [Home](https://github.com/jnick1/MyCollege/wiki)
 * [Data Standards](https://github.com/jnick1/MyCollege/wiki/Data-Standards)
-* [User Stories](https://github.com/jnick1/MyCollege/wiki/User-Stories)
 * [Bug Report Template](https://github.com/jnick1/MyCollege/wiki/Bug-Report-Template)
+* [User Stories](https://github.com/jnick1/MyCollege/wiki/User-Stories)
 * Use Cases
   * [UC1](https://github.com/jnick1/MyCollege/wiki/UC1)
   * [UC2](https://github.com/jnick1/MyCollege/wiki/UC2)
