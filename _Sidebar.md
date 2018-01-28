@@ -13,3 +13,5 @@
   * [UC7](https://github.com/jnick1/MyCollege/wiki/UC7)
   * [UC15](https://github.com/jnick1/MyCollege/wiki/UC15)
   * [UC16](https://github.com/jnick1/MyCollege/wiki/UC16)
+  * [UC17](https://github.com/jnick1/MyCollege/wiki/UC17)
+  * [UC18](https://github.com/jnick1/MyCollege/wiki/UC18)
