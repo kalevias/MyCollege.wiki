@@ -17,17 +17,9 @@ US8|As a college rep, I COULD be able to post photos to my profile.
 ID|User Story
 --|--
 US15|As a student, I MUST be able to search for a college.
-US16|As a student, I MUST be able to search for colleges based on distance from home.
-US17|As a student, I SHOULD be able to search for colleges based on number of students who attend. 
-US18|As a student, I COULD be able to search for colleges based on user reviews. 
-US19|As a student, I SHOULD be able to search for colleges based on tuition rates. 
-US20|As a student, I SHOULD be able to search for colleges based on average college entry exam scores. 
-US21|As a student, I SHOULD be able to search for colleges based on acceptance rates. 
-US22|As a student, I SHOULD be able to search for colleges based on student gender ratio.
-US23|As a student, I SHOULD be able to search for colleges based on student professor ratio. 
-US24|As a student, I COULD be able to search for colleges based on average financial aid packages. 
-US25|As a student, I COULD be able to search for colleges based on the existence of the availability of on campus housing. 
-US26|As a student, I WOULD LIKE to be able to search for colleges based on student activities. 
+US16|As a student, I MUST be able to filter my search results.
+US17|As a site admin, I MUST be able to create a college profile. 
+US18|As a site admin, I MUST be able to edit information on a college profile. 
 
 ## College matching & ranking
 ID|User Story
