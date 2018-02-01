@@ -30,7 +30,9 @@ US20|As a student, I SHOULD be able to enter in my grade information.
 US21|As a student, I SHOULD be able to enter in my desired career information.
 US22|As a student, I SHOULD be able to enter in my volunteering history.
 US23|As a student, I SHOULD be able to enter in my test scores. 
-US24|As a student, I SHOULD be able to upload a resume to my profile. 
+US24|As a student, I SHOULD be able to enter my interests. 
+US25|As a student, I SHOULD be able to upload a resume to my profile. 
+
 
 ## College event/Notifications Management 
 ID|User Story
