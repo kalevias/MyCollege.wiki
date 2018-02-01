@@ -20,7 +20,7 @@ US15|As a user, I MUST be able to search for a college.
 US16|As a user, I MUST be able to filter my search results.
 US17|As a site admin, I MUST be able to create a college profile. 
 US18|As a site admin, I MUST be able to edit information on a college profile. 
-US19|As a student, I MUST be able to view a college profile. 
+US19|As a user, I MUST be able to view a college profile. 
 
 ## College matching & ranking
 ID|User Story
