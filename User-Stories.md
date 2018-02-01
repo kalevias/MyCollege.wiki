@@ -25,11 +25,11 @@ US19|As a user, I MUST be able to view a college profile.
 ## College matching & ranking
 ID|User Story
 --|--
-US19|As a student, I SHOULD be able to indicate colleges that I am not interested in. 
+US19|As a student, I SHOULD be able to receive a ranking of colleges that best fit me. 
 US20|As a student, I SHOULD be able to enter in my grade information.
 US21|As a student, I SHOULD be able to enter in my desired career information.
 US22|As a student, I SHOULD be able to enter in my volunteering history.
-US23|As a student, I SHOULD be able to enter in my test scores.
+US23|As a student, I SHOULD be able to enter in my test scores. 
 US24|As a student, I SHOULD be able to upload a resume to my profile. 
 
 ## College event/Notifications Management 
