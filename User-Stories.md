@@ -29,6 +29,7 @@ US20|As a student, I SHOULD be able to complete my Educational profile.
 US21|As a SiteAdmin, I SHOULD be able to complete a college Educational profile. 
 US22|As a SiteAdmin, I SHOULD be able to complete a college Campus-Life profile. 
 US23|As a SiteAdmin, I SHOULD be able to complete a college Student-Life profile. 
+US24|As a SiteAdmin, I SHOULD be able to complete a college Financial Aid profile. 
 
 
 ## College matching functionality
