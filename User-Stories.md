@@ -37,4 +37,6 @@ ID|User Story
 --|--
 US25|As a student, I SHOULD be able to be matched with five top colleges. 
 US26|As a student, I SHOULD be able to answer questions to narrow down my college matches. 
+US27|As a student, I SHOULD be able to edit the answered questions under my College Match profile. 
+US28|As a student, I SHOULD be able to answer additional questions under my College Match profile. 
 ## Web scrapers
