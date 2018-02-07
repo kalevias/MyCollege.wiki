@@ -22,26 +22,18 @@ US17|As a site admin, I MUST be able to create a college profile.
 US18|As a site admin, I MUST be able to edit information on a college profile. 
 US19|As a user, I MUST be able to view a college profile. 
 
-## College matching & ranking
+## Completing Student & College Profiles
 ID|User Story
 --|--
-US19|As a student, I SHOULD be able to receive a ranking of colleges that best fit me. 
-US20|As a student, I SHOULD be able to enter in my grade information.
-US21|As a student, I SHOULD be able to enter in my desired career information.
-US22|As a student, I SHOULD be able to enter in my volunteering history.
-US23|As a student, I SHOULD be able to enter in my test scores. 
-US24|As a student, I SHOULD be able to enter my interests. 
-US25|As a student, I SHOULD be able to upload a resume to my profile. 
+US20|As a student, I SHOULD be able to complete my Educational profile. 
+US21|As a SiteAdmin, I SHOULD be able to complete a college Educational profile. 
+US22|As a SiteAdmin, I SHOULD be able to complete a college Campus-Life profile. 
+US23|As a SiteAdmin, I SHOULD be able to complete a college Student-Life profile. 
 
 
-## College event/Notifications Management 
+## College matching functionality
 ID|User Story
 --|--
-US9|As a college rep, I SHOULD be able to post about upcoming events. 
-US10|As a student, I COULD be able to filter events based on their category.
-US11|As a student, I MUST be able to view a list of the colleges I am following.
-US12|As a student, I SHOULD be able to follow colleges that interest me for updates. 
-US13|As a student, I SHOULD be able to receive notifications regarding colleges I follow.
-US14|As a student, I SHOULD be able to turn off notifications from colleges I follow. 
-
+US25|As a student, I SHOULD be able to be matched with five top colleges. 
+US26|As a student, I SHOULD be able to answer questions to narrow down my college matches. 
 ## Web scrapers
