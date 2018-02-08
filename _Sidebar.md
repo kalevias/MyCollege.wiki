@@ -20,3 +20,4 @@
   * [UC21](https://github.com/jnick1/MyCollege/wiki/UC21)
   * [UC22](https://github.com/jnick1/MyCollege/wiki/UC22)
   * [UC23](https://github.com/jnick1/MyCollege/wiki/UC23)
+  * [UC24](https://github.com/jnick1/MyCollege/wiki/UC24)
