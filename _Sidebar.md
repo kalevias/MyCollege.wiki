@@ -25,3 +25,7 @@
   * [UC26](https://github.com/jnick1/MyCollege/wiki/UC26)
   * [UC27](https://github.com/jnick1/MyCollege/wiki/UC27)
   * [UC28](https://github.com/jnick1/MyCollege/wiki/UC28)
+  * [UC29](https://github.com/jnick1/MyCollege/wiki/UC29)
+  * [UC30](https://github.com/jnick1/MyCollege/wiki/UC30)
+
+
