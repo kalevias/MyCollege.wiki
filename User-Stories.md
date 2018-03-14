@@ -39,4 +39,7 @@ US25|As a student, I SHOULD be able to be matched with five top colleges.
 US26|As a student, I SHOULD be able to answer questions to narrow down my college matches. 
 US27|As a student, I SHOULD be able to edit the answered questions under my College Matching profile. 
 US28|As a student, I SHOULD be able to answer additional questions under my College Matching profile. 
-## Web scrapers
+
+## Additional Functionality 
+US29|As a student, I SHOULD be able to see why a college scored the way it did. 
+US30|As a student, I SHOULD be able to view scholarship opportunities that are accepted by all colleges/universities. 
