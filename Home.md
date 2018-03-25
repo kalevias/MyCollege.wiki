@@ -23,5 +23,5 @@
   * Activity Diagrams
 * Sprint 6
   * [User Stories](https://github.com/jnick1/MyCollege/issues?utf8=✓&q=is%3Aissue+label%3A"Story"+milestone%3A"Release+0.5.0"), [Tasks](https://github.com/jnick1/MyCollege/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Task%22+milestone%3A%22Release+0.5.0%22)
-  * Use Cases ([UC29](https://github.com/jnick1/MyCollege/wiki/UC29), [UC30](https://github.com/jnick1/MyCollege/wiki/UC30)
+  * Use Cases ([UC29](https://github.com/jnick1/MyCollege/wiki/UC29), [UC30](https://github.com/jnick1/MyCollege/wiki/UC30))
   * Activity Diagrams
