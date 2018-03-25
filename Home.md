@@ -19,9 +19,9 @@
   * Issues completed: ([Jacob](https://github.com/jnick1/MyCollege/search?utf8=%E2%9C%93&q=state%3Aclosed+assignee%3Ajnick1+milestone%3A%22Release+0.3.0%22&type=Issues), [Naba](https://github.com/jnick1/MyCollege/search?utf8=%E2%9C%93&q=state%3Aclosed+assignee%3Anabashauk+milestone%3A%22Release+0.3.0%22&type=Issues), [Sierra](https://github.com/jnick1/MyCollege/search?utf8=%E2%9C%93&q=state%3Aclosed+assignee%3Aflamingfoxninja+milestone%3A%22Release+0.3.0%22&type=Issues), [David](https://github.com/jnick1/MyCollege/search?q=is%3Aissue+is%3Aclosed+assignee%3A%22oakland-poduska%22+milestone%3A%22Release+0.3.0%22+&type=Issues&utf8=%E2%9C%93), [Stephanie](https://github.com/jnick1/MyCollege/search?utf8=%E2%9C%93&q=state%3Aclosed+assignee%3Asagorham+milestone%3A%22Release+0.3.0%22&type=Issues), [Hamza](https://github.com/jnick1/MyCollege/search?utf8=%E2%9C%93&q=state%3Aclosed+assignee%3Ahamzashaukat+milestone%3A%22Release+0.3.0%22&type=Issues))
 * Sprint 5
   * [User Stories](https://github.com/jnick1/MyCollege/issues?utf8=✓&q=is%3Aissue+label%3A"Story"+milestone%3A"Release+0.4.0"), [Tasks](https://github.com/jnick1/MyCollege/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Task%22+milestone%3A%22Release+0.4.0%22)
-  * Use Cases
+  * Use Cases ([UC26](https://github.com/jnick1/MyCollege/wiki/UC26), [UC27](https://github.com/jnick1/MyCollege/wiki/UC27), [UC28](https://github.com/jnick1/MyCollege/wiki/UC28))
   * Activity Diagrams
 * Sprint 6
   * [User Stories](https://github.com/jnick1/MyCollege/issues?utf8=✓&q=is%3Aissue+label%3A"Story"+milestone%3A"Release+0.5.0"), [Tasks](https://github.com/jnick1/MyCollege/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Task%22+milestone%3A%22Release+0.5.0%22)
-  * Use Cases
+  * Use Cases ([UC29](https://github.com/jnick1/MyCollege/wiki/UC29), [UC30](https://github.com/jnick1/MyCollege/wiki/UC30)
   * Activity Diagrams
